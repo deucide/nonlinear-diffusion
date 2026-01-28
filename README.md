@@ -16,7 +16,7 @@ these implementations are all proofs of concept
   * uses galois library ([github](https://github.com/mhostetter/galois)) for inversion on galois field
     * library takes some time to initialize, ~5s to get GF() object on my machine
   * main function: sbox_like_diffuse, maps 4 bytes => 4 bytes
-    * in implementatino, 4 bytes represented with list of 4 ints between 0 and 255
+    * in implementation, 4 bytes represented with list of 4 ints between 0 and 255
 
 * _t_function.py: uses a modified t-function as diffusion function
   * maps 128 bits to 128 bits using modified t-function
